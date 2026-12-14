@@ -49,6 +49,21 @@
     margin-right: 10%;
 }
 
+#content p {
+    text-decoration: none;
+    background: linear-gradient(to right, #ff0076, #f20093, #e100ad, #b700db);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+    font-family: 'Redaction';
+    font-size: 35px;
+    display: flex;
+    justify-content: left;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
 #tabs {
     font-style: italic;
     font-family: 'Redaction';
